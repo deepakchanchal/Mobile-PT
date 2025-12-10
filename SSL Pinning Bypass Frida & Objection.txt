@@ -1,0 +1,20 @@
+To find out the arch version of the device, run following command.
+
+=>adb shell getprop ro.product.cpu.abi
+
+Check and run frida server in device
+
+=>adb shell /data/local/tmp/frida-server &
+
+
+List all running processes on device:Open new terminal and type following command.
+
+=>frida-ps -U
+=>frida-ps -Uai
+
+
+Bypass SSL Pinning using Objection
+
+=>objection -g com.synergy.sbimerchant explore
+
+#android sslpinning disable
